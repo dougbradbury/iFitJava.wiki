@@ -1,1 +1,4 @@
-Welcome to the iFitJava wiki!
+This Library supports the older iFit 'chirp' interface.  Read about the difference in the techonology here:
+http://www.ifit.com/iFitLive/supportIfitChirpResources.do
+
+KnownSupportedTreadmills
