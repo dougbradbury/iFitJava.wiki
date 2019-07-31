@@ -1,5 +1,5 @@
 This Library supports the older iFit 'chirp' interface.  Read about the difference in the techonology here:
-(http://www.ifit.com/iFitLive/supportIfitChirpResources.do)[https://web.archive.org/web/20100528011220/http://www.ifit.com/iFitLive/supportIfitChirpResources.do]
+[http://www.ifit.com/iFitLive/supportIfitChirpResources.do](https://web.archive.org/web/20100528011220/http://www.ifit.com/iFitLive/supportIfitChirpResources.do)
 
 List of [[KnownSupportedTreadmills]]
 
